@@ -34,5 +34,5 @@ PyStDc is currently under development.
 
 ## Licenses
 
-- Documentation: *\[will be added soon\]* <!-- [CC BY-SA 4.0](LICENSE-DOCUMENTATION) -->
-- Code examples: *\[will be added soon\]* <!-- [MIT](LICENSE-CODE) -->
+- Documentation: [CC BY-SA 4.0](LICENSE-DOCUMENTATION)
+- Code examples: [MIT](LICENSE-CODE)
